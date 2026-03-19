@@ -1,0 +1,19 @@
+[project]
+name = "forgery-detector"
+version = "0.1.0"
+description = "ID Document Forgery Detection Prototype"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fpdf2>=2.8.7",
+    "pillow>=12.1.1",
+    "streamlit>=1.55.0",
+    "timm>=1.0.25",
+    "torch>=2.10.0",
+    "torchvision>=0.25.0",
+    "transformers>=5.3.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.20,<0.10.0"]
+build-backend = "uv_build"

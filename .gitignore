@@ -1,0 +1,38 @@
+# --- Python / Environment ---
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# --- VS Code / IDE ---
+.vscode/
+.history/
+*.code-workspace
+
+# --- AI Models & Weights ---
+# Don't commit multi-gigabyte models downloaded by Transformers
+.cache/
+hub/
+models/
+*.bin
+*.pth
+*.onnx
+
+# --- Project Specific Data ---
+# Exclude the test images and golden templates to protect privacy
+data/test_samples/
+data/templates/
+*.jpg
+*.png
+*.jpeg
+
+# --- Forensic Artifacts ---
+# These are the temporary files created by your ELA/Similarity scripts
+temp_resaved.jpg
+heatmap.jpg
+forgery_report.json
+
+# --- System ---
+.DS_Store
+Thumbs.db
